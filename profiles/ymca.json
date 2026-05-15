@@ -1,0 +1,12 @@
+{
+  "profile": "ymca",
+  "default_data": "YXXXX0123456",
+  "header_url": "ymca.org",
+  "header_title": "YMCA",
+  "options": {
+    "no_holes": false,
+    "checksum": false,
+    "plus": false,
+    "text": false
+  }
+}
